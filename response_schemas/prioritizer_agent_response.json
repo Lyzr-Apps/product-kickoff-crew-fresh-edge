@@ -1,0 +1,288 @@
+{
+  "agent_name": "Prioritizer Agent",
+  "agent_id": "6979f850a5d355f8aa48b407",
+  "agent_purpose": "custom",
+  "description": "Returns competitive analysis, RICE-scored prioritized features, roadmap phases, and strategic recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "competitive_analysis": {
+        "competitors": [
+          {
+            "name": "string",
+            "strengths": [
+              "string"
+            ],
+            "weaknesses": [
+              "string"
+            ],
+            "market_position": "string"
+          }
+        ],
+        "market_gap": "string",
+        "differentiation_strategy": "string"
+      },
+      "prioritized_features": [
+        {
+          "feature_name": "string",
+          "rice_score": "number",
+          "reach": "number",
+          "impact": "number",
+          "confidence": "number",
+          "effort": "number",
+          "priority_rank": "number",
+          "phase": "string",
+          "rationale": "string"
+        }
+      ],
+      "roadmap_phases": {
+        "mvp": [
+          "string"
+        ],
+        "phase_1": [
+          "string"
+        ],
+        "phase_2": [
+          "string"
+        ]
+      },
+      "strategic_recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "competitive_analysis": {
+        "competitors": [
+          {
+            "name": "Pluralsight",
+            "strengths": [
+              "Wide range of technical content",
+              "Strong industry recognition"
+            ],
+            "weaknesses": [
+              "Limited personalization options",
+              "Subscription-based model may be costly for individuals"
+            ],
+            "market_position": "Leading provider of tech skills development with a focus on videos and courses."
+          },
+          {
+            "name": "Coursera",
+            "strengths": [
+              "Partnerships with universities",
+              "Diverse course offerings"
+            ],
+            "weaknesses": [
+              "Not specifically tailored for developers",
+              "Complex certification process"
+            ],
+            "market_position": "Popular platform for online courses across various domains."
+          }
+        ],
+        "market_gap": "Lack of tailored, AI-driven solutions specifically designed for developers that focus on personalized learning experiences.",
+        "differentiation_strategy": "Utilize AI algorithms to create highly personalized learning paths, focusing on developer skill sets and immediate practical applications."
+      },
+      "prioritized_features": [
+        {
+          "feature_name": "personalized learning paths",
+          "rice_score": 120,
+          "reach": 1000,
+          "impact": 8,
+          "confidence": 90,
+          "effort": 50,
+          "priority_rank": 1,
+          "phase": "MVP",
+          "rationale": "High impact on user engagement and satisfaction, addressing the specific needs of developers."
+        },
+        {
+          "feature_name": "skill gap analysis",
+          "rice_score": 80,
+          "reach": 800,
+          "impact": 7,
+          "confidence": 85,
+          "effort": 40,
+          "priority_rank": 2,
+          "phase": "MVP",
+          "rationale": "Helps users identify areas for improvement, making it essential for effective learning."
+        },
+        {
+          "feature_name": "auto-generated content",
+          "rice_score": 90,
+          "reach": 900,
+          "impact": 6,
+          "confidence": 80,
+          "effort": 30,
+          "priority_rank": 3,
+          "phase": "Phase 1",
+          "rationale": "Enhances user experience by providing relevant content dynamically, supporting learning paths."
+        },
+        {
+          "feature_name": "progress tracking",
+          "rice_score": 70,
+          "reach": 700,
+          "impact": 5,
+          "confidence": 75,
+          "effort": 20,
+          "priority_rank": 4,
+          "phase": "Phase 1",
+          "rationale": "Increases user motivation and accountability, crucial for self-paced learning."
+        },
+        {
+          "feature_name": "certificate generation",
+          "rice_score": 50,
+          "reach": 600,
+          "impact": 4,
+          "confidence": 70,
+          "effort": 15,
+          "priority_rank": 5,
+          "phase": "Phase 2",
+          "rationale": "Offers tangible rewards for users, enhancing the perceived value of the learning experience."
+        }
+      ],
+      "roadmap_phases": {
+        "mvp": [
+          "personalized learning paths",
+          "skill gap analysis"
+        ],
+        "phase_1": [
+          "auto-generated content",
+          "progress tracking"
+        ],
+        "phase_2": [
+          "certificate generation"
+        ]
+      },
+      "strategic_recommendations": [
+        "Focus initial marketing efforts on developer communities and forums to ensure early adoption.",
+        "Consider forming partnerships with tech companies to provide real-world relevance to the curriculum."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Prioritizer Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T11:59:53.761197",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "competitive_analysis": {
+        "competitors": [
+          {
+            "name": "Pluralsight",
+            "strengths": [
+              "Wide range of technical content",
+              "Strong industry recognition"
+            ],
+            "weaknesses": [
+              "Limited personalization options",
+              "Subscription-based model may be costly for individuals"
+            ],
+            "market_position": "Leading provider of tech skills development with a focus on videos and courses."
+          },
+          {
+            "name": "Coursera",
+            "strengths": [
+              "Partnerships with universities",
+              "Diverse course offerings"
+            ],
+            "weaknesses": [
+              "Not specifically tailored for developers",
+              "Complex certification process"
+            ],
+            "market_position": "Popular platform for online courses across various domains."
+          }
+        ],
+        "market_gap": "Lack of tailored, AI-driven solutions specifically designed for developers that focus on personalized learning experiences.",
+        "differentiation_strategy": "Utilize AI algorithms to create highly personalized learning paths, focusing on developer skill sets and immediate practical applications."
+      },
+      "prioritized_features": [
+        {
+          "feature_name": "personalized learning paths",
+          "rice_score": 120,
+          "reach": 1000,
+          "impact": 8,
+          "confidence": 90,
+          "effort": 50,
+          "priority_rank": 1,
+          "phase": "MVP",
+          "rationale": "High impact on user engagement and satisfaction, addressing the specific needs of developers."
+        },
+        {
+          "feature_name": "skill gap analysis",
+          "rice_score": 80,
+          "reach": 800,
+          "impact": 7,
+          "confidence": 85,
+          "effort": 40,
+          "priority_rank": 2,
+          "phase": "MVP",
+          "rationale": "Helps users identify areas for improvement, making it essential for effective learning."
+        },
+        {
+          "feature_name": "auto-generated content",
+          "rice_score": 90,
+          "reach": 900,
+          "impact": 6,
+          "confidence": 80,
+          "effort": 30,
+          "priority_rank": 3,
+          "phase": "Phase 1",
+          "rationale": "Enhances user experience by providing relevant content dynamically, supporting learning paths."
+        },
+        {
+          "feature_name": "progress tracking",
+          "rice_score": 70,
+          "reach": 700,
+          "impact": 5,
+          "confidence": 75,
+          "effort": 20,
+          "priority_rank": 4,
+          "phase": "Phase 1",
+          "rationale": "Increases user motivation and accountability, crucial for self-paced learning."
+        },
+        {
+          "feature_name": "certificate generation",
+          "rice_score": 50,
+          "reach": 600,
+          "impact": 4,
+          "confidence": 70,
+          "effort": 15,
+          "priority_rank": 5,
+          "phase": "Phase 2",
+          "rationale": "Offers tangible rewards for users, enhancing the perceived value of the learning experience."
+        }
+      ],
+      "roadmap_phases": {
+        "mvp": [
+          "personalized learning paths",
+          "skill gap analysis"
+        ],
+        "phase_1": [
+          "auto-generated content",
+          "progress tracking"
+        ],
+        "phase_2": [
+          "certificate generation"
+        ]
+      },
+      "strategic_recommendations": [
+        "Focus initial marketing efforts on developer communities and forums to ensure early adoption.",
+        "Consider forming partnerships with tech companies to provide real-world relevance to the curriculum."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Prioritizer Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

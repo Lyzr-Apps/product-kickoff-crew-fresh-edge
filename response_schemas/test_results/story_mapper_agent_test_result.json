@@ -1,0 +1,162 @@
+{
+  "agent_name": "Story Mapper Agent",
+  "agent_id": "6979f879a5d355f8aa48b418",
+  "test_message": "Features to convert: Personalized learning paths (high priority), Skill gap analysis (high priority), Auto-generated content (medium priority), Progress tracking (medium priority), Certificate generation (low priority)",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-28T12:00:24.362384",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "user_stories": [
+        {
+          "story_id": "US-001",
+          "title": "Create personalized learning paths for users",
+          "user_story": "As a learner, I want to receive a personalized learning path, so that I can follow a course tailored to my needs and goals.",
+          "acceptance_criteria": [
+            "Given a user's profile and preferences, When the user signs up or updates preferences, Then the system generates a custom learning path with recommended modules.",
+            "Given an existing user, When they complete a skill assessment, Then the learning path is updated accordingly.",
+            "Given a user with incomplete modules, When viewing their dashboard, Then the next recommended module in the path is clearly highlighted."
+          ],
+          "story_points": 13,
+          "priority": "High",
+          "sprint_recommendation": "Sprint 1",
+          "dependencies": [
+            "US-002"
+          ],
+          "labels": [
+            "frontend",
+            "backend",
+            "recommendation-engine"
+          ],
+          "epic": "Personalized Learning"
+        },
+        {
+          "story_id": "US-002",
+          "title": "Provide skill gap analysis for users",
+          "user_story": "As a learner, I want to see what skills I lack compared to my goals, so that I know what to focus on.",
+          "acceptance_criteria": [
+            "Given a user's targeted career or skill set, When the user views their skill profile, Then the system displays a comparison between their current and desired skills.",
+            "Given available course modules, When skill gaps are identified, Then suggestions for relevant modules are shown.",
+            "Given completion of new modules, When a skill is acquired, Then the skill gap analysis updates in real time."
+          ],
+          "story_points": 8,
+          "priority": "High",
+          "sprint_recommendation": "Sprint 1",
+          "dependencies": [],
+          "labels": [
+            "frontend",
+            "backend",
+            "analytics"
+          ],
+          "epic": "Personalized Learning"
+        },
+        {
+          "story_id": "US-003",
+          "title": "Auto-generate content for individual learning modules",
+          "user_story": "As a content creator, I want the system to auto-generate module content, so that I can scale up course offering efficiently.",
+          "acceptance_criteria": [
+            "Given a topic or learning objective input, When content generation is triggered, Then the system produces a draft module with structured lessons and assessments.",
+            "Given generated content, When reviewed by the creator, Then it can be edited and published.",
+            "Given generated content, When saved, Then it is stored and available for path recommendations."
+          ],
+          "story_points": 13,
+          "priority": "Medium",
+          "sprint_recommendation": "Sprint 2",
+          "dependencies": [
+            "US-001"
+          ],
+          "labels": [
+            "backend",
+            "ai",
+            "content-management"
+          ],
+          "epic": "Content Management"
+        },
+        {
+          "story_id": "US-004",
+          "title": "Allow users to track their learning progress",
+          "user_story": "As a learner, I want to see my progress in courses and modules, so that I can stay motivated and know what remains to be completed.",
+          "acceptance_criteria": [
+            "Given a user's learning path, When modules are completed, Then progress bars and completion percentages reflect updated status.",
+            "Given access to the dashboard, When viewing any course, Then module and overall progress is clearly displayed.",
+            "Given partially completed modules, When resuming a course, Then the system indicates the next lesson to continue."
+          ],
+          "story_points": 5,
+          "priority": "Medium",
+          "sprint_recommendation": "Sprint 2",
+          "dependencies": [
+            "US-001"
+          ],
+          "labels": [
+            "frontend",
+            "backend"
+          ],
+          "epic": "Learner Engagement"
+        },
+        {
+          "story_id": "US-005",
+          "title": "Generate certificates upon course completion",
+          "user_story": "As a learner, I want an official certificate after finishing a course, so that I can showcase my achievement.",
+          "acceptance_criteria": [
+            "Given a completed learning path, When all required modules are marked as completed, Then the system generates a downloadable certificate.",
+            "Given a user who has earned a certificate, When they access their profile, Then they can view and download certificates earned.",
+            "Given unsuccessful completion, When not all modules are passed, Then certificate generation is not enabled."
+          ],
+          "story_points": 3,
+          "priority": "Low",
+          "sprint_recommendation": "Sprint 3",
+          "dependencies": [
+            "US-004"
+          ],
+          "labels": [
+            "backend",
+            "pdf-generation"
+          ],
+          "epic": "Recognition"
+        }
+      ],
+      "sprint_plan": {
+        "sprint_1": {
+          "stories": [
+            "US-001",
+            "US-002"
+          ],
+          "total_points": 21,
+          "focus": "MVP core features: personalization and skill gap analysis"
+        },
+        "sprint_2": {
+          "stories": [
+            "US-003",
+            "US-004"
+          ],
+          "total_points": 18,
+          "focus": "Enhancements: auto-generated content and progress tracking"
+        },
+        "sprint_3": {
+          "stories": [
+            "US-005"
+          ],
+          "total_points": 3,
+          "focus": "Certificate generation and final touches"
+        }
+      },
+      "technical_debt_stories": [
+        {
+          "story_id": "TD-001",
+          "title": "Refactor recommendation engine for scalability",
+          "description": "Refactor the personalized path recommendation logic to support future expansion and handle increased user load efficiently.",
+          "impact": "High"
+        }
+      ],
+      "total_story_count": 5,
+      "total_estimated_points": 42
+    },
+    "metadata": {
+      "agent_name": "Story Mapper Agent",
+      "timestamp": "2024-06-14T13:32:45Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"user_stories\": [\n      {\n        \"story_id\": \"US-001\",\n        \"title\": \"Create personalized learning paths for users\",\n        \"user_story\": \"As a learner, I want to receive a personalized learning path, so that I can follow a course tailored to my needs and goals.\",\n        \"acceptance_criteria\": [\n          \"Given a user's profile and preferences, When the user signs up or updates preferences, Then the system generates a custom learning path with recommended modules.\",\n          \"Given an existing user, When they complete a skill assessment, Then the learning path is updated accordingly.\",\n          \"Given a user with incomplete modules, When viewing their dashboard, Then the next recommended module in the path is clearly highlighted.\"\n        ],\n        \"story_points\": 13,\n        \"priority\": \"High\",\n        \"sprint_recommendation\": \"Sprint 1\",\n        \"dependencies\": [\"US-002\"],\n        \"labels\": [\"frontend\", \"backend\", \"recommendation-engine\"],\n        \"epic\": \"Personalized Learning\"\n      },\n      {\n        \"story_id\": \"US-002\",\n        \"title\": \"Provide skill gap analysis for users\",\n        \"user_story\": \"As a learner, I want to see what skills I lack compared to my goals, so that I know what to focus on.\",\n        \"acceptance_criteria\": [\n          \"Given a user's targeted career or skill set, When the user views their skill profile, Then the system displays a comparison between their current and desired skills.\",\n          \"Given available course modules, When skill gaps are identified, Then suggestions for relevant modules are shown.\",\n          \"Given completion of new modules, When a skill is acquired, Then the skill gap analysis updates in real time.\"\n        ],\n        \"story_points\": 8,\n        \"priority\": \"High\",\n        \"sprint_recommendation\": \"Sprint 1\",\n        \"dependencies\": [],\n        \"labels\": [\"frontend\", \"backend\", \"analytics\"],\n        \"epic\": \"Personalized Learning\"\n      },\n      {\n        \"story_id\": \"US-003\",\n        \"title\": \"Auto-generate content for individual learning modules\",\n        \"user_story\": \"As a content creator, I want the system to auto-generate module content, so that I can scale up course offering efficiently.\",\n        \"acceptance_criteria\": [\n          \"Given a topic or learning objective input, When content generation is triggered, Then the system produces a draft module with structured lessons and assessments.\",\n          \"Given generated content, When reviewed by the creator, Then it can be edited and published.\",\n          \"Given generated content, When saved, Then it is stored and available for path recommendations.\"\n        ],\n        \"story_points\": 13,\n        \"priority\": \"Medium\",\n        \"sprint_recommendation\": \"Sprint 2\",\n        \"dependencies\": [\"US-001\"],\n        \"labels\": [\"backend\", \"ai\", \"content-management\"],\n        \"epic\": \"Content Management\"\n      },\n      {\n        \"story_id\": \"US-004\",\n        \"title\": \"Allow users to track their learning progress\",\n        \"user_story\": \"As a learner, I want to see my progress in courses and modules, so that I can stay motivated and know what remains to be completed.\",\n        \"acceptance_criteria\": [\n          \"Given a user's learning path, When modules are completed, Then progress bars and completion percentages reflect updated status.\",\n          \"Given access to the dashboard, When viewing any course, Then module and overall progress is clearly displayed.\",\n          \"Given partially completed modules, When resuming a course, Then the system indicates the next lesson to continue.\"\n        ],\n        \"story_points\": 5,\n        \"priority\": \"Medium\",\n        \"sprint_recommendation\": \"Sprint 2\",\n        \"dependencies\": [\"US-001\"],\n        \"labels\": [\"frontend\", \"backend\"],\n        \"epic\": \"Learner Engagement\"\n      },\n      {\n        \"story_id\": \"US-005\",\n        \"title\": \"Generate certificates upon course completion\",\n        \"user_story\": \"As a learner, I want an official certificate after finishing a course, so that I can showcase my achievement.\",\n        \"acceptance_criteria\": [\n          \"Given a completed learning path, When all required modules are marked as completed, Then the system generates a downloadable certificate.\",\n          \"Given a user who has earned a certificate, When they access their profile, Then they can view and download certificates earned.\",\n          \"Given unsuccessful completion, When not all modules are passed, Then certificate generation is not enabled.\"\n        ],\n        \"story_points\": 3,\n        \"priority\": \"Low\",\n        \"sprint_recommendation\": \"Sprint 3\",\n        \"dependencies\": [\"US-004\"],\n        \"labels\": [\"backend\", \"pdf-generation\"],\n        \"epic\": \"Recognition\"\n      }\n    ],\n    \"sprint_plan\": {\n      \"sprint_1\": {\n        \"stories\": [\"US-001\", \"US-002\"],\n        \"total_points\": 21,\n        \"focus\": \"MVP core features: personalization and skill gap analysis\"\n      },\n      \"sprint_2\": {\n        \"stories\": [\"US-003\", \"US-004\"],\n        \"total_points\": 18,\n        \"focus\": \"Enhancements: auto-generated content and progress tracking\"\n      },\n      \"sprint_3\": {\n        \"stories\": [\"US-005\"],\n        \"total_points\": 3,\n        \"focus\": \"Certificate generation and final touches\"\n      }\n    },\n    \"technical_debt_stories\": [\n      {\n        \"story_id\": \"TD-001\",\n        \"title\": \"Refactor recommendation engine for scalability\",\n        \"description\": \"Refactor the personalized path recommendation logic to support future expansion and handle increased user load efficiently.\",\n        \"impact\": \"High\"\n      }\n    ],\n    \"total_story_count\": 5,\n    \"total_estimated_points\": 42\n  },\n  \"metadata\": {\n    \"agent_name\": \"Story Mapper Agent\",\n    \"timestamp\": \"2024-06-14T13:32:45Z\"\n  }\n}"
+}

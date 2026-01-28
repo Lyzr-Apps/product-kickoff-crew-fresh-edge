@@ -1,0 +1,150 @@
+{
+  "agent_name": "Product Ops Agent",
+  "agent_id": "6979f8aea5d355f8aa48b425",
+  "agent_purpose": "custom",
+  "description": "Returns packaged deliverable with executive summary, stakeholder notifications, distribution checklist, and document links",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "deliverable_package": {
+        "executive_summary": "string",
+        "prd_summary": "string",
+        "roadmap_summary": "string",
+        "stories_summary": "string",
+        "next_steps": [
+          "string"
+        ]
+      },
+      "stakeholder_notification": {
+        "subject": "string",
+        "body": "string",
+        "recipients_suggested": [
+          "string"
+        ],
+        "send_status": "string"
+      },
+      "distribution_checklist": [
+        {
+          "item": "string",
+          "status": "string",
+          "owner": "string"
+        }
+      ],
+      "document_links": {
+        "full_prd": "string",
+        "roadmap": "string",
+        "user_stories": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "deliverable_package": {
+        "executive_summary": "The AI Curriculum Builder is a SaaS tool aimed at revolutionizing curriculum creation for educators and curriculum designers by integrating AI-driven content assembly, personalization, and analytics. The product launch is sequenced over three sprints, targeting key personas in K-12, higher education, and corporate learning. Features are prioritized using RICE scoring and informed by user stories mapped to clear acceptance criteria. This package provides full visibility into the development path, intended outcomes, and next steps for stakeholders.",
+        "prd_summary": "Key personas include K-12 Educators (simplicity and standards alignment), Higher Ed Instructors (advanced customization), and Corporate L&D Managers (analytics and rapid upskilling). Primary features: drag-and-drop curriculum builder, AI-powered content suggestions, standards mapping, real-time team collaboration, and analytics dashboard.",
+        "roadmap_summary": "The roadmap prioritizes builder infrastructure and standards mapping (RICE: 80) for early delivery, followed by AI content generation (RICE: 65), and analytics/dashboard features (RICE: 52). Activities are divided across three sprints with clear phasing.",
+        "stories_summary": "User stories focus on core flows: assembling courses with modules, AI-driven content suggestions, live team collaboration, and analytics access. Each story includes acceptance criteria and is mapped to sprint phases for accurate tracking.",
+        "next_steps": [
+          "Finalize Figma prototype and share for design review",
+          "Schedule technical scoping workshop for AI modules",
+          "Gather early adopter feedback from pilot educators"
+        ]
+      },
+      "stakeholder_notification": {
+        "subject": "AI Curriculum Builder Product Kickoff Package \u2013 Executive Summary & Deliverables",
+        "body": "Dear Stakeholders,\n\nWe are pleased to share the completed product kickoff package for the AI Curriculum Builder. This initiative will empower educators and curriculum designers to streamline course creation and personalize AI learning experiences with intelligent tools.\n\nHighlights include:\n- Product Requirements Document detailing key personas (K-12 Educators, Higher Ed Instructors, Corporate L&D Managers) and features (drag-and-drop builder, AI content suggestions, standards mapping, analytics dashboard).\n- Prioritized roadmap leveraging RICE scoring, structured for delivery over three agile sprints.\n- User stories with clear acceptance criteria, mapped to each development phase.\n\nFull documents are available at the following links:\n- PRD: https://company-docs.com/ai-curriculum-builder/full_prd\n- Roadmap: https://company-docs.com/ai-curriculum-builder/roadmap\n- User Stories: https://company-docs.com/ai-curriculum-builder/user_stories\n\nNext steps:\n1. Finalize Figma prototype and share for design review\n2. Schedule technical scoping workshop for AI modules\n3. Gather early adopter feedback from pilot educators\n\nPlease review and reach out for any clarifications. We look forward to continued collaboration.\n\nBest regards,\nProduct Operations",
+        "recipients_suggested": [
+          "stakeholder1@company.com",
+          "stakeholder2@company.com"
+        ],
+        "send_status": "sent"
+      },
+      "distribution_checklist": [
+        {
+          "item": "Aggregate PRD, roadmap, and stories into single summary document",
+          "status": "complete",
+          "owner": "Product Ops"
+        },
+        {
+          "item": "Save and reference all source document links",
+          "status": "complete",
+          "owner": "Product Ops"
+        },
+        {
+          "item": "Generate and send stakeholder notification email",
+          "status": "complete",
+          "owner": "Product Ops"
+        }
+      ],
+      "document_links": {
+        "full_prd": "https://company-docs.com/ai-curriculum-builder/full_prd",
+        "roadmap": "https://company-docs.com/ai-curriculum-builder/roadmap",
+        "user_stories": "https://company-docs.com/ai-curriculum-builder/user_stories"
+      }
+    },
+    "metadata": {
+      "agent_name": "Product Ops Agent",
+      "timestamp": "2024-06-12T17:13:42Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T12:01:17.145653",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "deliverable_package": {
+        "executive_summary": "The AI Curriculum Builder is a SaaS tool aimed at revolutionizing curriculum creation for educators and curriculum designers by integrating AI-driven content assembly, personalization, and analytics. The product launch is sequenced over three sprints, targeting key personas in K-12, higher education, and corporate learning. Features are prioritized using RICE scoring and informed by user stories mapped to clear acceptance criteria. This package provides full visibility into the development path, intended outcomes, and next steps for stakeholders.",
+        "prd_summary": "Key personas include K-12 Educators (simplicity and standards alignment), Higher Ed Instructors (advanced customization), and Corporate L&D Managers (analytics and rapid upskilling). Primary features: drag-and-drop curriculum builder, AI-powered content suggestions, standards mapping, real-time team collaboration, and analytics dashboard.",
+        "roadmap_summary": "The roadmap prioritizes builder infrastructure and standards mapping (RICE: 80) for early delivery, followed by AI content generation (RICE: 65), and analytics/dashboard features (RICE: 52). Activities are divided across three sprints with clear phasing.",
+        "stories_summary": "User stories focus on core flows: assembling courses with modules, AI-driven content suggestions, live team collaboration, and analytics access. Each story includes acceptance criteria and is mapped to sprint phases for accurate tracking.",
+        "next_steps": [
+          "Finalize Figma prototype and share for design review",
+          "Schedule technical scoping workshop for AI modules",
+          "Gather early adopter feedback from pilot educators"
+        ]
+      },
+      "stakeholder_notification": {
+        "subject": "AI Curriculum Builder Product Kickoff Package \u2013 Executive Summary & Deliverables",
+        "body": "Dear Stakeholders,\n\nWe are pleased to share the completed product kickoff package for the AI Curriculum Builder. This initiative will empower educators and curriculum designers to streamline course creation and personalize AI learning experiences with intelligent tools.\n\nHighlights include:\n- Product Requirements Document detailing key personas (K-12 Educators, Higher Ed Instructors, Corporate L&D Managers) and features (drag-and-drop builder, AI content suggestions, standards mapping, analytics dashboard).\n- Prioritized roadmap leveraging RICE scoring, structured for delivery over three agile sprints.\n- User stories with clear acceptance criteria, mapped to each development phase.\n\nFull documents are available at the following links:\n- PRD: https://company-docs.com/ai-curriculum-builder/full_prd\n- Roadmap: https://company-docs.com/ai-curriculum-builder/roadmap\n- User Stories: https://company-docs.com/ai-curriculum-builder/user_stories\n\nNext steps:\n1. Finalize Figma prototype and share for design review\n2. Schedule technical scoping workshop for AI modules\n3. Gather early adopter feedback from pilot educators\n\nPlease review and reach out for any clarifications. We look forward to continued collaboration.\n\nBest regards,\nProduct Operations",
+        "recipients_suggested": [
+          "stakeholder1@company.com",
+          "stakeholder2@company.com"
+        ],
+        "send_status": "sent"
+      },
+      "distribution_checklist": [
+        {
+          "item": "Aggregate PRD, roadmap, and stories into single summary document",
+          "status": "complete",
+          "owner": "Product Ops"
+        },
+        {
+          "item": "Save and reference all source document links",
+          "status": "complete",
+          "owner": "Product Ops"
+        },
+        {
+          "item": "Generate and send stakeholder notification email",
+          "status": "complete",
+          "owner": "Product Ops"
+        }
+      ],
+      "document_links": {
+        "full_prd": "https://company-docs.com/ai-curriculum-builder/full_prd",
+        "roadmap": "https://company-docs.com/ai-curriculum-builder/roadmap",
+        "user_stories": "https://company-docs.com/ai-curriculum-builder/user_stories"
+      }
+    },
+    "metadata": {
+      "agent_name": "Product Ops Agent",
+      "timestamp": "2024-06-12T17:13:42Z"
+    }
+  },
+  "test_passed": true
+}

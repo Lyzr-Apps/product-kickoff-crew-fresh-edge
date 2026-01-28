@@ -1,0 +1,218 @@
+{
+  "agent_name": "PRD Builder Agent",
+  "agent_id": "6979f82f88953e3309db3077",
+  "agent_purpose": "custom",
+  "description": "Returns structured product requirements including problem statement, user personas, features, technical constraints, and success metrics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "problem_statement": "string",
+      "user_personas": [
+        {
+          "name": "string",
+          "demographics": "string",
+          "behaviors": "string",
+          "needs": "string"
+        }
+      ],
+      "features": [
+        {
+          "name": "string",
+          "description": "string",
+          "user_value": "string"
+        }
+      ],
+      "technical_constraints": [
+        "string"
+      ],
+      "success_metrics": [
+        {
+          "metric": "string",
+          "target": "string",
+          "measurement": "string"
+        }
+      ],
+      "executive_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "problem_statement": "Developers often face difficulty in identifying and addressing their skill gaps due to fragmented resources and lack of personalized guidance. Traditional learning platforms provide generic courses, which may not efficiently bridge individual gaps or align with specific career goals. There is a need for an intelligent tool that assesses a developer\u2019s existing skills and generates a tailored learning path to accelerate their growth.",
+      "user_personas": [
+        {
+          "name": "Aspiring Software Developer",
+          "demographics": "Age 18-25, college student or recent graduate, early-career technologist",
+          "behaviors": "Actively seeking to build core software skills, participates in coding bootcamps, self-learns online, uses GitHub",
+          "needs": "Clear guidance on what to learn next, efficient way to become job-ready, targeted resources to close knowledge gaps"
+        },
+        {
+          "name": "Experienced Developer Upskiller",
+          "demographics": "Age 25-40, mid-career professional, works in software or IT",
+          "behaviors": "Wants to transition to new technologies/stacks, tracks industry trends, learns in spare time, uses online learning platforms",
+          "needs": "Personalized upskilling paths, quick identification of areas needing improvement, support for career growth or changing specialties"
+        },
+        {
+          "name": "Technical Team Lead",
+          "demographics": "Age 30-45, manages or mentors developers, works in medium to large tech companies",
+          "behaviors": "Evaluates team skills regularly, encourages continuous learning, curates training for team members",
+          "needs": "Ability to map team skill gaps, recommend focused learning paths, monitor and support developer growth"
+        }
+      ],
+      "features": [
+        {
+          "name": "Automated Skill Gap Assessment",
+          "description": "Interactive quizzes, coding challenges, and codebase analysis to identify user\u2019s current skillset and gaps across multiple domains and technologies.",
+          "user_value": "Allows developers to pinpoint precise areas for improvement and saves time compared to manual self-assessment."
+        },
+        {
+          "name": "Personalized Learning Path Generator",
+          "description": "AI dynamically creates a curriculum tailored to each user\u2019s skill level and goals, including a sequenced list of topics, resources, and practice exercises.",
+          "user_value": "Maximizes learning efficiency by providing only the most relevant topics and resources needed for upskilling."
+        },
+        {
+          "name": "Curated Resource Integration",
+          "description": "Aggregates and ranks resources (articles, tutorials, videos, open-source projects) from multiple platforms to support different learning preferences.",
+          "user_value": "Eliminates the need for users to search for reliable resources, ensuring high-quality material is readily available."
+        },
+        {
+          "name": "Progress Tracking and Feedback",
+          "description": "Tracks user progress along the custom curriculum, provides feedback after each topic or exercise, and refines recommendations as skills improve.",
+          "user_value": "Keeps users motivated and on track, ensuring consistent advancement and measurable improvement."
+        },
+        {
+          "name": "Team Dashboard for Skill Profiling",
+          "description": "Allows leads to view aggregate skill gaps across their team, assign learning paths, and monitor collective progress.",
+          "user_value": "Enables targeted upskilling initiatives and data-driven decision-making for tech leads and managers."
+        }
+      ],
+      "technical_constraints": [
+        "Requires integration with code repositories (GitHub, GitLab) for code analysis",
+        "Dependence on up-to-date APIs from third-party learning platforms",
+        "Handling user data privacy and compliance for skill assessments",
+        "Scalable AI/ML infrastructure for real-time path generation"
+      ],
+      "success_metrics": [
+        {
+          "metric": "User Engagement",
+          "target": "60% of users completing at least 75% of their personalized curriculum",
+          "measurement": "Track curriculum completion rates via platform analytics"
+        },
+        {
+          "metric": "Skill Gap Reduction",
+          "target": "Average skill gap score reduced by 40% within 3 months of usage",
+          "measurement": "Pre- and post-assessment comparison scores"
+        },
+        {
+          "metric": "Team Upskill Adoption",
+          "target": "At least 70% of team leads actively assign and monitor learning paths",
+          "measurement": "Count of team dashboards created and actively used"
+        },
+        {
+          "metric": "Resource Utilization Satisfaction",
+          "target": "Average user satisfaction rating of 4.5/5 for recommended resources",
+          "measurement": "User survey and in-app feedback"
+        }
+      ],
+      "executive_summary": "The AI-powered curriculum builder addresses the challenge developers face in bridging skill gaps by generating personalized learning paths. Through automated assessment and tailored resource curation, users receive guided, efficient paths to upskill, while team leads gain insights to foster collective growth. This solution aims to accelerate developer learning outcomes and enhance team capabilities."
+    },
+    "metadata": {
+      "agent_name": "PRD Builder Agent",
+      "timestamp": "2024-06-12T17:08:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T11:59:38.943242",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "problem_statement": "Developers often face difficulty in identifying and addressing their skill gaps due to fragmented resources and lack of personalized guidance. Traditional learning platforms provide generic courses, which may not efficiently bridge individual gaps or align with specific career goals. There is a need for an intelligent tool that assesses a developer\u2019s existing skills and generates a tailored learning path to accelerate their growth.",
+      "user_personas": [
+        {
+          "name": "Aspiring Software Developer",
+          "demographics": "Age 18-25, college student or recent graduate, early-career technologist",
+          "behaviors": "Actively seeking to build core software skills, participates in coding bootcamps, self-learns online, uses GitHub",
+          "needs": "Clear guidance on what to learn next, efficient way to become job-ready, targeted resources to close knowledge gaps"
+        },
+        {
+          "name": "Experienced Developer Upskiller",
+          "demographics": "Age 25-40, mid-career professional, works in software or IT",
+          "behaviors": "Wants to transition to new technologies/stacks, tracks industry trends, learns in spare time, uses online learning platforms",
+          "needs": "Personalized upskilling paths, quick identification of areas needing improvement, support for career growth or changing specialties"
+        },
+        {
+          "name": "Technical Team Lead",
+          "demographics": "Age 30-45, manages or mentors developers, works in medium to large tech companies",
+          "behaviors": "Evaluates team skills regularly, encourages continuous learning, curates training for team members",
+          "needs": "Ability to map team skill gaps, recommend focused learning paths, monitor and support developer growth"
+        }
+      ],
+      "features": [
+        {
+          "name": "Automated Skill Gap Assessment",
+          "description": "Interactive quizzes, coding challenges, and codebase analysis to identify user\u2019s current skillset and gaps across multiple domains and technologies.",
+          "user_value": "Allows developers to pinpoint precise areas for improvement and saves time compared to manual self-assessment."
+        },
+        {
+          "name": "Personalized Learning Path Generator",
+          "description": "AI dynamically creates a curriculum tailored to each user\u2019s skill level and goals, including a sequenced list of topics, resources, and practice exercises.",
+          "user_value": "Maximizes learning efficiency by providing only the most relevant topics and resources needed for upskilling."
+        },
+        {
+          "name": "Curated Resource Integration",
+          "description": "Aggregates and ranks resources (articles, tutorials, videos, open-source projects) from multiple platforms to support different learning preferences.",
+          "user_value": "Eliminates the need for users to search for reliable resources, ensuring high-quality material is readily available."
+        },
+        {
+          "name": "Progress Tracking and Feedback",
+          "description": "Tracks user progress along the custom curriculum, provides feedback after each topic or exercise, and refines recommendations as skills improve.",
+          "user_value": "Keeps users motivated and on track, ensuring consistent advancement and measurable improvement."
+        },
+        {
+          "name": "Team Dashboard for Skill Profiling",
+          "description": "Allows leads to view aggregate skill gaps across their team, assign learning paths, and monitor collective progress.",
+          "user_value": "Enables targeted upskilling initiatives and data-driven decision-making for tech leads and managers."
+        }
+      ],
+      "technical_constraints": [
+        "Requires integration with code repositories (GitHub, GitLab) for code analysis",
+        "Dependence on up-to-date APIs from third-party learning platforms",
+        "Handling user data privacy and compliance for skill assessments",
+        "Scalable AI/ML infrastructure for real-time path generation"
+      ],
+      "success_metrics": [
+        {
+          "metric": "User Engagement",
+          "target": "60% of users completing at least 75% of their personalized curriculum",
+          "measurement": "Track curriculum completion rates via platform analytics"
+        },
+        {
+          "metric": "Skill Gap Reduction",
+          "target": "Average skill gap score reduced by 40% within 3 months of usage",
+          "measurement": "Pre- and post-assessment comparison scores"
+        },
+        {
+          "metric": "Team Upskill Adoption",
+          "target": "At least 70% of team leads actively assign and monitor learning paths",
+          "measurement": "Count of team dashboards created and actively used"
+        },
+        {
+          "metric": "Resource Utilization Satisfaction",
+          "target": "Average user satisfaction rating of 4.5/5 for recommended resources",
+          "measurement": "User survey and in-app feedback"
+        }
+      ],
+      "executive_summary": "The AI-powered curriculum builder addresses the challenge developers face in bridging skill gaps by generating personalized learning paths. Through automated assessment and tailored resource curation, users receive guided, efficient paths to upskill, while team leads gain insights to foster collective growth. This solution aims to accelerate developer learning outcomes and enhance team capabilities."
+    },
+    "metadata": {
+      "agent_name": "PRD Builder Agent",
+      "timestamp": "2024-06-12T17:08:00Z"
+    }
+  },
+  "test_passed": true
+}

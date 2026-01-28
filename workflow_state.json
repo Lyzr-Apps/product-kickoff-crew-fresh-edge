@@ -1,0 +1,55 @@
+{
+  "workflow_created": true,
+  "agents_created": true,
+  "total_agents": 5,
+  "manager_agent": {
+    "name": "Product Kickoff Orchestrator",
+    "agent_id": "6979f8dea5d355f8aa48b42c",
+    "type": "manager",
+    "model": "gpt-4.1",
+    "provider": "OpenAI"
+  },
+  "sub_agents": [
+    {
+      "name": "PRD Builder Agent",
+      "agent_id": "6979f82f88953e3309db3077",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "response_schema": "response_schemas/prd_builder_agent_response.json"
+    },
+    {
+      "name": "Prioritizer Agent",
+      "agent_id": "6979f850a5d355f8aa48b407",
+      "type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "Perplexity",
+      "response_schema": "response_schemas/prioritizer_agent_response.json"
+    },
+    {
+      "name": "Story Mapper Agent",
+      "agent_id": "6979f879a5d355f8aa48b418",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "response_schema": "response_schemas/story_mapper_agent_response.json"
+    },
+    {
+      "name": "Product Ops Agent",
+      "agent_id": "6979f8aea5d355f8aa48b425",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "tools": ["gmail"],
+      "response_schema": "response_schemas/product_ops_agent_response.json"
+    }
+  ],
+  "workflow_structure": {
+    "nodes": 7,
+    "edges": 9,
+    "entry_point": "Product Kickoff Orchestrator",
+    "execution_flow": "sequential"
+  },
+  "response_schemas_saved": true,
+  "timestamp": "2026-01-28T00:00:00Z"
+}

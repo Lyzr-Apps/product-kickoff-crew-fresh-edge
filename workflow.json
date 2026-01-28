@@ -1,0 +1,224 @@
+{
+  "workflow_name": "Product Kickoff Crew",
+  "workflow_type": "manager-subagent",
+  "description": "Complete product kickoff workflow that creates PRD, prioritized roadmap, user stories, and stakeholder deliverables",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Product Idea Input",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "orchestrator_agent",
+      "type": "Agent",
+      "label": "Product Kickoff Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "6979f8dea5d355f8aa48b42c",
+      "agent_type": "manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "position": { "x": 350, "y": 200 }
+    },
+    {
+      "id": "prd_builder_agent",
+      "type": "Agent",
+      "label": "PRD Builder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979f82f88953e3309db3077",
+      "agent_type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "position": { "x": 600, "y": 50 }
+    },
+    {
+      "id": "prioritizer_agent",
+      "type": "Agent",
+      "label": "Prioritizer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979f850a5d355f8aa48b407",
+      "agent_type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "Perplexity",
+      "position": { "x": 600, "y": 150 }
+    },
+    {
+      "id": "story_mapper_agent",
+      "type": "Agent",
+      "label": "Story Mapper Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979f879a5d355f8aa48b418",
+      "agent_type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "position": { "x": 600, "y": 250 }
+    },
+    {
+      "id": "product_ops_agent",
+      "type": "Agent",
+      "label": "Product Ops Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979f8aea5d355f8aa48b425",
+      "agent_type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "tools": ["gmail"],
+      "position": { "x": 600, "y": 350 }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Deliverable Package",
+      "nodeCategory": "end",
+      "position": { "x": 850, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "orchestrator_agent"
+    },
+    {
+      "source": "orchestrator_agent",
+      "target": "prd_builder_agent"
+    },
+    {
+      "source": "orchestrator_agent",
+      "target": "prioritizer_agent"
+    },
+    {
+      "source": "orchestrator_agent",
+      "target": "story_mapper_agent"
+    },
+    {
+      "source": "orchestrator_agent",
+      "target": "product_ops_agent"
+    },
+    {
+      "source": "prd_builder_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "prioritizer_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "story_mapper_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "product_ops_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "manager": {
+      "name": "Product Kickoff Orchestrator",
+      "agent_id": "6979f8dea5d355f8aa48b42c",
+      "description": "Coordinates the sequential execution of all sub-agents, passes outputs between stages, and aggregates the final comprehensive deliverable combining PRD, roadmap, stories, and package",
+      "role": "Product Kickoff Workflow Manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6979f82f88953e3309db3077",
+        "6979f850a5d355f8aa48b407",
+        "6979f879a5d355f8aa48b418",
+        "6979f8aea5d355f8aa48b425"
+      ],
+      "response_schema": "response_schemas/product_kickoff_orchestrator_response.json"
+    },
+    "sub_agents": [
+      {
+        "name": "PRD Builder Agent",
+        "agent_id": "6979f82f88953e3309db3077",
+        "description": "Drafts structured product requirements including problem statement, target user personas, feature list with descriptions, technical constraints, and measurable success metrics based on the input product idea",
+        "role": "Product Requirements Specialist",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "temperature": 0.5,
+        "top_p": 0.95,
+        "response_schema": "response_schemas/prd_builder_agent_response.json"
+      },
+      {
+        "name": "Prioritizer Agent",
+        "agent_id": "6979f850a5d355f8aa48b407",
+        "description": "Researches competitors in the product space, analyzes market positioning, and applies RICE scoring (Reach, Impact, Confidence, Effort) to rank features into a prioritized roadmap with phases",
+        "role": "Product Prioritization Analyst",
+        "model": "sonar-pro",
+        "provider": "Perplexity",
+        "temperature": 0.3,
+        "top_p": 1,
+        "response_schema": "response_schemas/prioritizer_agent_response.json"
+      },
+      {
+        "name": "Story Mapper Agent",
+        "agent_id": "6979f879a5d355f8aa48b418",
+        "description": "Converts prioritized features into JIRA-ready user stories with proper format (As a/I want/So that), detailed acceptance criteria, story point estimates, and sprint recommendations",
+        "role": "Agile Story Mapping Specialist",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "temperature": 0.4,
+        "top_p": 1,
+        "response_schema": "response_schemas/story_mapper_agent_response.json"
+      },
+      {
+        "name": "Product Ops Agent",
+        "agent_id": "6979f8aea5d355f8aa48b425",
+        "description": "Packages all outputs into a cohesive final deliverable document, generates executive summary, creates stakeholder notification content, and prepares distribution-ready materials",
+        "role": "Product Operations Specialist",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "temperature": 0.4,
+        "top_p": 1,
+        "tools": [
+          {
+            "tool_name": "gmail",
+            "tool_source": "composio",
+            "action_names": ["GMAIL_SEND_EMAIL"]
+          }
+        ],
+        "response_schema": "response_schemas/product_ops_agent_response.json"
+      }
+    ]
+  },
+  "execution_flow": {
+    "type": "sequential",
+    "stages": [
+      {
+        "stage": 1,
+        "agent": "PRD Builder Agent",
+        "input": "Product Idea",
+        "output": "Structured PRD"
+      },
+      {
+        "stage": 2,
+        "agent": "Prioritizer Agent",
+        "input": "PRD from Stage 1",
+        "output": "Prioritized Roadmap with RICE scores"
+      },
+      {
+        "stage": 3,
+        "agent": "Story Mapper Agent",
+        "input": "Roadmap from Stage 2",
+        "output": "JIRA-ready User Stories"
+      },
+      {
+        "stage": 4,
+        "agent": "Product Ops Agent",
+        "input": "All outputs from Stages 1-3",
+        "output": "Final Deliverable Package + Stakeholder Notifications"
+      }
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "total_agents": 5,
+    "total_nodes": 7,
+    "total_edges": 9,
+    "entry_point": "Product Kickoff Orchestrator",
+    "trigger": "Launch Product Kickoff button on Dashboard"
+  }
+}
